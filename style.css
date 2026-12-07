@@ -1,0 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #142b4a;
+    --blue: #24558a;
+    --gold: #d6a84f;
+    --cream: #f8f6f0;
+    --white: #ffffff;
+    --text: #253247;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.header {
+    min-height: 78px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--white);
+    box-shadow: 0 3px 18px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: var(--navy);
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.navbar {
+    display: flex;
+    gap: 28px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+
+.cart-button {
+    padding: 11px 18px;
+    background: var(--navy);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#cartCount {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 3px 7px;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+
+.hero {
+    min-height: 470px;
+    padding: 75px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(120deg, #142b4a, #285987);
+    color: white;
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.subtitle {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 55px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-content > p:not(.subtitle) {
+    color: #e0e8f2;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 8px;
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    transform: translateY(-3px);
+    background: white;
+}
+
+.hero-image {
+    min-width: 260px;
+    min-height: 260px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.book-icon {
+    font-size: 110px;
+}
+
+.hero-image p {
+    color: #fff;
+    font-weight: 600;
+}
+
+.books-section {
+    padding: 80px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.about-section h2 {
+    font-size: 34px;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.book-tools {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.book-tools input,
+.book-tools select {
+    padding: 13px 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    font: inherit;
+    min-width: 230px;
+    outline: none;
+}
+
+.book-tools input:focus {
+    border-color: var(--blue);
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.book-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.book-cover {
+    height: 220px;
+    background: #e9edf3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+}
+
+.book-info {
+    padding: 18px;
+}
+
+.book-info h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.book-info p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.book-price {
+    color: var(--blue);
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+
+.book-info button {
+    width: 100%;
+    padding: 11px;
+    background: var(--navy);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.book-info button:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.about-section {
+    padding: 75px 10%;
+    text-align: center;
+    background: white;
+}
+
+.about-section p:last-child {
+    max-width: 650px;
+    margin: 15px auto 0;
+    color: #687386;
+}
+
+.contact-section {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.contact-section form {
+    max-width: 500px;
+    margin: 25px auto 0;
+    display: grid;
+    gap: 14px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.contact-section textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-section button {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: var(--navy);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+footer {
+    padding: 25px;
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+    .book-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .book-tools {
+        flex-direction: column;
+    }
+
+    .book-tools input,
+    .book-tools select {
+        width: 100%;
+    }
+}

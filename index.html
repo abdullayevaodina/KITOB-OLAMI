@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KITOB OLAMI — zamonaviy onlayn kitob do'koni">
+    <title>KITOB OLAMI | Onlayn kitob do‘koni</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">📚 KITOB <span>OLAMI</span></a>
+
+        <nav class="navbar">
+            <a href="#home">Bosh sahifa</a>
+            <a href="#books">Kitoblar</a>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="cart-button" id="cartButton">
+                🛒 Savatcha <span id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="subtitle">KITOB OLAMI ONLAYN DO‘KONI</p>
+                <h1>Har bir kitob — yangi bir <span>olam!</span></h1>
+                <p>
+                    Sevimli kitoblaringizni biz bilan kashf eting.
+                    Bilim va ilhom sari ilk qadamni bugun boshlang!
+                </p>
+                <a href="#books" class="main-button">Kitoblarni ko‘rish →</a>
+            </div>
+
+            <div class="hero-image">
+                <div class="book-icon">📚</div>
+                <p>Bilim — eng katta boylik!</p>
+            </div>
+        </section>
+
+        <section class="books-section" id="books">
+            <div class="section-heading">
+                <p class="subtitle">BIZNING TO‘PLAM</p>
+                <h2>Mashhur kitoblar</h2>
+                <p>O‘zingiz uchun eng yaxshi kitobni tanlang.</p>
+            </div>
+
+            <div class="book-tools">
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Kitob nomini qidiring..."
+                >
+
+                <select id="categoryFilter">
+                    <option value="all">Barcha kategoriyalar</option>
+                    <option value="Badiiy">Badiiy adabiyot</option>
+                    <option value="Ilmiy">Ilmiy kitoblar</option>
+                    <option value="Bolalar">Bolalar adabiyoti</option>
+                </select>
+            </div>
+
+            <div class="book-grid" id="bookGrid"></div>
+        </section>
+
+        <section class="about-section" id="about">
+            <p class="subtitle">BIZ HAQIMIZDA</p>
+            <h2>KITOB OLAMI — bilim va ilhom manbai</h2>
+            <p>
+                Bizning maqsadimiz kitobxonlarga sevimli kitoblarini
+                qulay va tez topish imkoniyatini yaratishdir.
+            </p>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <h2>Biz bilan bog‘laning</h2>
+            <p>Savol va takliflaringizni bizga yuboring.</p>
+            <form id="contactForm">
+                <input type="text" placeholder="Ismingiz" required>
+                <input type="email" placeholder="Elektron pochtangiz" required>
+                <textarea placeholder="Xabaringiz" required></textarea>
+                <button type="submit">Xabar yuborish</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 KITOB OLAMI. Barcha huquqlar himoyalangan.</p>
+        <p>Veb tizimlari fanidan mustaqil loyiha.</p>
+    </footer>
+
+</body>
